@@ -49,6 +49,9 @@
 
 - Changes are merged back into the current release. 
 
+## Visualization 
+
+![Sincarne-branching-model](https://github.com/user-attachments/assets/c21cfa74-0e01-49d6-9a2f-391c54c6bdc5)
 
 # Rules
 
